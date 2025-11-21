@@ -1,0 +1,133 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "role": "Admin",
+      "password": "admin123"
+    },
+    {
+      "id": "a528",
+      "username": "cashier",
+      "role": "Cashier",
+      "password": "cashier"
+    },
+    {
+      "id": "1761830349724",
+      "username": "staff",
+      "password": "staff",
+      "role": "Staff"
+    },
+    {
+      "id": "1761830528021",
+      "username": "cashier123",
+      "password": "cashier123",
+      "role": "Cashier"
+    },
+    {
+      "id": "1762432867294",
+      "username": "admin25",
+      "password": "admin25",
+      "role": "Admin"
+    }
+  ],
+  "sales": [
+    {
+      "id": "1",
+      "date": "2023-10-01",
+      "amount": 150,
+      "category": "Food",
+      "branch": "Main",
+      "description": "Lunch sales"
+    },
+    {
+      "id": "2",
+      "date": "2023-10-01",
+      "amount": 200,
+      "category": "Beverages",
+      "branch": "Main",
+      "description": "Coffee sales"
+    },
+    {
+      "id": "8ed6",
+      "date": "2025-02-11",
+      "amount": 100,
+      "category": "Food",
+      "branch": "Main",
+      "description": ""
+    },
+    {
+      "date": "2025-11-07",
+      "amount": 50,
+      "category": "Beverages",
+      "branch": "Branch 1",
+      "description": "",
+      "id": "wABdA95"
+    },
+    {
+      "date": "2025-11-07",
+      "amount": 200,
+      "category": "Beverages",
+      "branch": "Main",
+      "description": "",
+      "id": "UKGWk27"
+    },
+    {
+      "date": "2025-10-31",
+      "amount": 250,
+      "category": "Food",
+      "branch": "Main",
+      "description": "",
+      "id": "57nQhz4"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "1",
+      "date": "2023-10-01",
+      "amount": 50,
+      "category": "Utilities",
+      "description": "Electricity bill"
+    },
+    {
+      "id": "2",
+      "date": "2023-10-01",
+      "amount": 30,
+      "category": "Supplies",
+      "description": "Office supplies"
+    },
+    {
+      "id": "26aa",
+      "date": "2025-10-10",
+      "amount": 25,
+      "category": "Utilities",
+      "description": ""
+    },
+    {
+      "date": "2025-11-07",
+      "amount": 50,
+      "category": "Supplies",
+      "description": "",
+      "id": "_02bAMg"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "011b",
+      "name": "Books",
+      "quantity": 6,
+      "minStock": 5,
+      "price": 50,
+      "category": "Supplies"
+    },
+    {
+      "id": "5cee",
+      "name": "Milk",
+      "quantity": 6,
+      "minStock": 5,
+      "price": 100,
+      "category": "Food"
+    }
+  ],
+  "notifications": []
+}
